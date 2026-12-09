@@ -31,7 +31,7 @@
   },
   "player": {
     "appliedTPE": 1199,
-    "bankedTPE": 35,
+    "bankedTPE": 40,
     "birthplace": "New Jersey, USA",
     "currentLeague": "SHL",
     "currentTeamID": 12,
@@ -41,7 +41,7 @@
     "jerseyNumber": 89,
     "name": "Jagger Eriksson",
     "position": "Right Wing",
-    "totalTPE": 1234,
+    "totalTPE": 1239,
     "weight": 185
   },
   "stats": {
@@ -49,30 +49,30 @@
     "league": "SHL",
     "regular": {
       "advanced": {
-        "CFPct": 41.07,
-        "FFPct": 39.754,
-        "GA60": 4.161,
-        "GF60": 2.226,
-        "PDO": 98.181,
-        "SA60": 39.636,
-        "SF60": 25.857
+        "CFPct": 41.263,
+        "FFPct": 39.687,
+        "GA60": 4.28,
+        "GF60": 2.192,
+        "PDO": 97.672,
+        "SA60": 39.316,
+        "SF60": 25.808
       },
-      "assists": 36,
-      "gamesPlayed": 102,
-      "giveaways": 112,
-      "goals": 15,
-      "hits": 160,
-      "pim": 44,
-      "plusMinus": -54,
-      "points": 51,
+      "assists": 37,
+      "gamesPlayed": 106,
+      "giveaways": 120,
+      "goals": 16,
+      "hits": 166,
+      "pim": 46,
+      "plusMinus": -61,
+      "points": 53,
       "ppPoints": 10,
-      "ppTimeOnIce": 6317,
+      "ppTimeOnIce": 7067,
       "shPoints": 1,
-      "shTimeOnIce": 3915,
+      "shTimeOnIce": 4118,
       "shotsBlocked": 31,
-      "shotsOnGoal": 164,
-      "takeaways": 63,
-      "timeOnIce": 109896
+      "shotsOnGoal": 174,
+      "takeaways": 67,
+      "timeOnIce": 115903
     },
     "season": 91,
     "team": "SFP"
