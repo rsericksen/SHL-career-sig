@@ -31,7 +31,7 @@
   },
   "player": {
     "appliedTPE": 1239,
-    "bankedTPE": 15,
+    "bankedTPE": 23,
     "birthplace": "New Jersey, USA",
     "currentLeague": "SHL",
     "currentTeamID": 12,
@@ -41,7 +41,7 @@
     "jerseyNumber": 89,
     "name": "Jagger Eriksson",
     "position": "Right Wing",
-    "totalTPE": 1254,
+    "totalTPE": 1262,
     "weight": 185
   },
   "stats": {
